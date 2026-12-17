@@ -22,3 +22,10 @@
 
   # pdf: optional - can be omitted if no slides available
   # detail optional
+
+- title: "Through the G-Polymatroid Glass and What Unit Commitment Finds There"
+  occasion: "<a href='https://www.fondation-hadamard.fr/fr/programmes/les-programmes-thematiques/home/pgmo-days/' rel='external nofollow noopener' target='_blank'>PGMODays 2026</a>"
+  place: "Palaiseau, France"
+  date: "Nov 2026"
+  sort_date: "2026-11"
+  # pdf: "/assets/pdf/presentations/MSc_Colloquim_Chadolias_Michail_Presentation.pdf"
